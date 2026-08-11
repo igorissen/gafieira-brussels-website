@@ -1,0 +1,8 @@
+# Build output (Render publish directory)
+dist/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
