@@ -44,7 +44,7 @@ Feed this file to open-design to sketch the prototype. It contains everything ne
 | CTA (regular) | Contactez-nous | Contact us |
 
 ### 3.2 Hero
-- **Tagline FR:** Samba de Gafieira à Brussels — la danse de couple brésilienne, élégante et joyeuse.
+- **Tagline FR:** Samba de Gafieira à Bruxelles — la danse de couple brésilienne, élégante et joyeuse.
 - **Tagline EN:** Samba de Gafieira in Brussels — the elegant, joyful Brazilian partner dance.
 - **Subheadline (summer) FR:** Cet été, découvrez la Samba de Gafieira lors d'une initiation découverte gratuite. Aucune expérience requise — venez seul·e ou à deux.
 - **Subheadline (summer) EN:** This summer, discover Samba de Gafieira with a free discovery initiation. No experience needed — come alone or with a partner.
@@ -52,7 +52,7 @@ Feed this file to open-design to sketch the prototype. It contains everything ne
 - **Subheadline (regular) EN:** Want to discover Samba de Gafieira? Contact us for more information about the classes.
 - **Button (summer) FR:** Venez essayer gratuitement — **EN:** Come try it for free
 - **Button (regular) FR:** Contactez-nous — **EN:** Contact us
-- **Photo alt FR:** Plusieurs couples dansant la Samba de Gafieira à Brussels — **EN:** Couples dancing Samba de Gafieira in Brussels
+- **Photo alt FR:** Plusieurs couples dansant la Samba de Gafieira à Bruxelles — **EN:** Couples dancing Samba de Gafieira in Brussels
 
 ### 3.3 What is Samba de Gafieira?
 - **Heading FR:** Qu'est-ce que la Samba de Gafieira ? — **EN:** What is Samba de Gafieira?
@@ -67,14 +67,14 @@ Feed this file to open-design to sketch the prototype. It contains everything ne
 
 ### 3.4 The teacher
 - **Heading FR:** Le professeur — **EN:** The teacher
-- **Body FR:** Salut 👋, moi c'est Ismaël. Non, je ne suis pas brésilien 🤭 — je suis originaire de Côte d'Ivoire 🇨🇮. Grâce à ma cousine 🤗, j'ai découvert la Samba de Gafieira en 2010, et je continue de la pratiquer. J'enseigne depuis 2015 pour que la gafieira reste vivante à Bruxelles, après que mon professeur a émis le souhait d'arrêter. Envie d'en savoir plus ? Venez danser avec nous.
-- **Body EN:** Hi 👋, I'm Ismaël. No, I'm not Brazilian 🤭 — I'm originally from Ivory Coast 🇨🇮. Thanks to my cousin 🤗, I discovered Samba de Gafieira in 2010, and I still dance it. I've been teaching since 2015 to keep gafieira alive in Brussels, after my teacher expressed the wish to stop. Want to know more? Come dance with us.
+- **Body FR:** Salut 👋, moi c'est Ismaël. Non, je ne suis pas brésilien 🤭 — je suis originaire de Côte d'Ivoire 🇨🇮. Grâce à ma cousine 🤗, j'ai découvert la Samba de Gafieira en 2010. J'ai progressé de niveaux tout en restant présent dans les niveaux de base comme assistant. J'ai commencé à donner cours en 2015 quand mon professeur a cessé d'enseigner et m'a demandé de reprendre le flambeau pour que la gafieira reste vivante à Bruxelles. Envie d'en savoir plus ? Venez danser avec nous.
+- **Body EN:** Hi 👋, I'm Ismaël. No, I'm not Brazilian 🤭 — I'm originally from Ivory Coast 🇨🇮. Thanks to my cousin 🤗, I discovered Samba de Gafieira in 2010. I progressed through the levels while staying involved in the beginner levels as an assistant. I started teaching in 2015, when my teacher stopped teaching and asked me to pick up the torch to keep gafieira alive in Brussels. Want to know more? Come dance with us.
 - **Photo alt FR:** Ismaël en pleine démonstration de Samba de Gafieira — **EN:** Ismaël performing Samba de Gafieira
 
 ### 3.5 Venues
 - **Heading FR:** Les lieux de cours — **EN:** Where we dance
 - **Venue 1 FR:** The Sister Brussels Café — tous les vendredis — **EN:** The Sister Brussels Café — every Friday
-- **Venue 1 address:** Rue Chair et Pain 3, 1000 Brussels / Brussels — **Google Maps link:** `https://www.google.com/maps/search/?api=1&query=Rue%20Chair%20et%20Pain%203%2C%201000%20Brussels` — label FR: `Ouvrir dans Google Maps` / EN: `Open in Google Maps`
+- **Venue 1 address:** FR `Rue Chair et Pain 3, 1000 Bruxelles` / EN `Rue Chair et Pain 3, 1000 Brussels` — **Google Maps link:** `https://www.google.com/maps/search/?api=1&query=Rue%20Chair%20et%20Pain%203%2C%201000%20Brussels` — label FR: `Ouvrir dans Google Maps` / EN: `Open in Google Maps`
 - **Venue 2 FR:** GC de Maalbeek — les lundis et jeudis, deux fois par mois — **EN:** GC de Maalbeek — Mondays and Thursdays, twice a month
 - **Venue 2 address:** Rue Général Leman 118, 1040 Etterbeek — **Google Maps link:** `https://www.google.com/maps/search/?api=1&query=Rue%20G%C3%A9n%C3%A9ral%20Leman%20118%2C%201040%20Etterbeek` — label FR: `Ouvrir dans Google Maps` / EN: `Open in Google Maps`
 - **Map approach (DEC-010):** no embedded map — each address links out to Google Maps in a new tab. Keeps the page fast on bad connections.
@@ -94,7 +94,7 @@ Feed this file to open-design to sketch the prototype. It contains everything ne
 - **Email:** `info@gafieira.brussels` (mailto link — confirm mailbox on new domain)
 
 ### 3.7 Footer
-- **FR:** © 2026 Gafieira Brussels — Samba de Gafieira à Brussels
+- **FR:** © 2026 Gafieira Brussels — Samba de Gafieira à Bruxelles
 - **EN:** © 2026 Gafieira Brussels — Samba de Gafieira in Brussels
 
 ## 4. Seasonal mode (switch all five in one pass)

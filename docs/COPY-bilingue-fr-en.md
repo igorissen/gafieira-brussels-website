@@ -19,11 +19,11 @@ Placeholders to replace: none — all copy confirmed (2026-08-10).
 ## 0. SEO (not visible on page)
 
 **Title**
-- FR: `Samba de Gafieira à Brussels | Gafieira Brussels`
+- FR: `Samba de Gafieira à Bruxelles | Gafieira Brussels`
 - EN: `Samba de Gafieira in Brussels | Gafieira Brussels`
 
 **Meta description**
-- FR: `Cours de Samba de Gafieira à Brussels avec Gafieira Brussels — la danse de couple brésilienne, élégante et joyeuse. Initiation découverte gratuite cet été. Infos sur WhatsApp.`
+- FR: `Cours de Samba de Gafieira à Bruxelles avec Gafieira Brussels — la danse de couple brésilienne, élégante et joyeuse. Initiation découverte gratuite cet été. Infos sur WhatsApp.`
 - EN: `Samba de Gafieira classes in Brussels with Gafieira Brussels — the elegant, joyful Brazilian partner dance. Free discovery initiation this summer. Get in touch on WhatsApp.`
 
 **Language:** `lang="fr"` default, toggle to `lang="en"`.
@@ -48,7 +48,7 @@ Placeholders to replace: none — all copy confirmed (2026-08-10).
 ## 2. Hero
 
 **Tagline / headline**
-- FR: `Samba de Gafieira à Brussels — la danse de couple brésilienne, élégante et joyeuse.`
+- FR: `Samba de Gafieira à Bruxelles — la danse de couple brésilienne, élégante et joyeuse.`
 - EN: `Samba de Gafieira in Brussels — the elegant, joyful Brazilian partner dance.`
 
 **Subheadline — summer mode**
@@ -68,8 +68,8 @@ Placeholders to replace: none — all copy confirmed (2026-08-10).
 - EN: `Contact us`
 
 **Photo alt (suggestion)**
-- FR: `Couple dansant la Samba de Gafieira à Brussels`
-- EN: `Couple dancing Samba de Gafieira in Brussels`
+- FR: `Plusieurs couples dansant la Samba de Gafieira à Bruxelles`
+- EN: `Couples dancing Samba de Gafieira in Brussels`
 
 ---
 
@@ -104,8 +104,8 @@ Placeholders to replace: none — all copy confirmed (2026-08-10).
 - EN: `The teacher`
 
 **Body**
-- FR: `Salut 👋, moi c'est Ismaël. Non, je ne suis pas brésilien 🤭 — je suis originaire de Côte d'Ivoire 🇨🇮. Grâce à ma cousine 🤗, j'ai découvert la Samba de Gafieira en 2010, et je continue de la pratiquer. J'enseigne depuis 2015 pour que la gafieira reste vivante à Bruxelles, après que mon professeur a émis le souhait d'arrêter. Envie d'en savoir plus ? Venez danser avec nous.`
-- EN: `Hi 👋, I'm Ismaël. No, I'm not Brazilian 🤭 — I'm originally from Ivory Coast 🇨🇮. Thanks to my cousin 🤗, I discovered Samba de Gafieira in 2010, and I still dance it. I've been teaching since 2015 to keep gafieira alive in Brussels, after my teacher expressed the wish to stop. Want to know more? Come dance with us.`
+- FR: `Salut 👋, moi c'est Ismaël. Non, je ne suis pas brésilien 🤭 — je suis originaire de Côte d'Ivoire 🇨🇮. Grâce à ma cousine 🤗, j'ai découvert la Samba de Gafieira en 2010. J'ai progressé de niveaux tout en restant présent dans les niveaux de base comme assistant. J'ai commencé à donner cours en 2015 quand mon professeur a cessé d'enseigner et m'a demandé de reprendre le flambeau pour que la gafieira reste vivante à Bruxelles. Envie d'en savoir plus ? Venez danser avec nous.`
+- EN: `Hi 👋, I'm Ismaël. No, I'm not Brazilian 🤭 — I'm originally from Ivory Coast 🇨🇮. Thanks to my cousin 🤗, I discovered Samba de Gafieira in 2010. I progressed through the levels while staying involved in the beginner levels as an assistant. I started teaching in 2015, when my teacher stopped teaching and asked me to pick up the torch to keep gafieira alive in Brussels. Want to know more? Come dance with us.`
 
 **Photo alt**
 - FR: `Ismaël en pleine démonstration de Samba de Gafieira`
@@ -122,7 +122,7 @@ Placeholders to replace: none — all copy confirmed (2026-08-10).
 **Venue 1**
 - FR: `The Sister Brussels Café — tous les vendredis`
 - EN: `The Sister Brussels Café — every Friday`
-- Address: `Rue Chair et Pain 3, 1000 Brussels` / `Rue Chair et Pain 3, 1000 Brussels`
+- Address: FR `Rue Chair et Pain 3, 1000 Bruxelles` / EN `Rue Chair et Pain 3, 1000 Brussels`
 - Maps link (both languages): `https://www.google.com/maps/search/?api=1&query=Rue%20Chair%20et%20Pain%203%2C%201000%20Brussels` — link label FR: `Ouvrir dans Google Maps` / EN: `Open in Google Maps`
 
 **Venue 2**
@@ -171,7 +171,7 @@ Placeholders to replace: none — all copy confirmed (2026-08-10).
 
 ## 7. Footer
 
-- FR: `© 2026 Gafieira Brussels — Samba de Gafieira à Brussels`
+- FR: `© 2026 Gafieira Brussels — Samba de Gafieira à Bruxelles`
 - EN: `© 2026 Gafieira Brussels — Samba de Gafieira in Brussels`
 
 ---
