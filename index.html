@@ -154,6 +154,33 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
 .venue__map svg{width:1em;height:1em}
 .lieux__note{margin-top:1.8rem;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.15rem 1.4rem;font-size:.98rem;line-height:1.6;text-align:center}
 
+/* ---------- Dates ---------- */
+.cal__legend{list-style:none;margin:0 0 1.4rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;align-items:baseline}
+.cal__legend li{display:flex;align-items:baseline;gap:.5rem;font-size:.88rem;line-height:1.5;color:var(--muted)}
+.cal__legend li b{color:var(--fg);font-weight:600}
+.cal__dot{width:10px;height:10px;border-radius:50%;background:var(--navy);flex:none;align-self:center}
+.cal__dot--alt{background:var(--accent)}
+.cal__wrap{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.cal{border:1px solid var(--border);border-radius:16px;background:var(--surface);padding:1.1rem 1.2rem 1.25rem}
+.cal__name{font-family:var(--font-display);font-weight:500;font-size:1.02rem;line-height:1.25;margin:0 0 .85rem}
+.cal__name .yr{color:var(--muted);font-weight:400;font-size:.9em}
+.cal__weekdays{display:grid;grid-template-columns:repeat(7,1fr);margin-bottom:.4rem}
+.cal__weekdays span{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;padding:.15rem 0}
+.cal__grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cal__day{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:.85rem;line-height:1;color:var(--muted);border-radius:9px;font-variant-numeric:tabular-nums}
+.cal__day--blank{background:none}
+.cal__day--class{position:relative;background:var(--navy);color:var(--cream);font-weight:600}
+.cal__day--gc{background:transparent;color:var(--fg);font-weight:600}
+.cal__day--gc::before{content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--navy)}
+.cal__day--gc::after{content:"";position:absolute;right:5px;bottom:5px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.cal__day--practice{background:var(--accent);color:var(--navy);font-weight:600}
+.sched__switch{display:inline-flex;max-width:100%;border:1px solid var(--border);border-radius:999px;background:var(--surface);padding:4px;margin:0 0 1.4rem;gap:2px}
+.sched__switch button{flex:1;border:0;background:transparent;color:var(--muted);font-weight:600;font-size:.92rem;line-height:1.25;padding:.55rem 1.1rem;border-radius:999px;transition:background .18s,color .18s}
+.sched__switch button:hover{color:var(--fg)}
+.sched__switch button[aria-pressed="true"]{background:var(--navy);color:var(--cream)}
+.sched__note{display:none;margin:1.8rem 0 0;padding:1.15rem 1.4rem;background:var(--surface);border:1px solid var(--border);border-radius:16px;font-size:.95rem;line-height:1.6;color:var(--muted);text-align:center}
+.sched__note[data-visible="true"]{display:block}
+
 /* ---------- Contact ---------- */
 .contact{position:relative;color:var(--cream);background:var(--navy);overflow:hidden}
 .contact__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -378,6 +405,31 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
     </div>
   </section>
 
+  <section class="section dates" id="dates" data-od-id="dates">
+    <div class="container">
+      <h2 class="h2" data-reveal data-i18n="dates.title" data-od-id="heading-dates">Dates des cours</h2>
+      <div class="sched__switch" data-reveal role="group" aria-label="Lieu" data-od-id="schedule-switch">
+        <button type="button" data-venue-btn="gc" aria-pressed="true" data-i18n="dates.switch.gc">GC de Maalbeek</button>
+        <button type="button" data-venue-btn="sister" aria-pressed="false" data-i18n="dates.switch.sister">The Sister Brussels Café</button>
+      </div>
+      <p class="lead" data-reveal data-i18n="dates.lead.gc" data-sched-lead>Voici toutes les dates de la saison, de septembre à juin.</p>
+      <div data-schedule data-reveal>
+        <ul class="cal__legend">
+          <li><span class="cal__dot"></span><b>Cours débutant</b> lun. 19:30–20:30 · jeu. 19:30–20:30</li>
+          <li><span class="cal__dot cal__dot--alt"></span><b>Cours intermédiaire</b> lun. 20:30–21:30 · jeu. 20:30–21:30</li>
+        </ul>
+        <div class="cal__wrap">
+          <article class="cal">
+            <h3 class="cal__name">Septembre <span class="yr">2026</span></h3>
+            <div class="cal__weekdays"><span>lun.</span><span>mar.</span><span>mer.</span><span>jeu.</span><span>ven.</span><span>sam.</span><span>dim.</span></div>
+            <div class="cal__grid"><span class="cal__day cal__day--blank"></span><span class="cal__day">1</span><span class="cal__day">2</span><span class="cal__day">3</span><span class="cal__day">4</span><span class="cal__day">5</span><span class="cal__day">6</span><span class="cal__day">7</span><span class="cal__day">8</span><span class="cal__day">9</span><span class="cal__day">10</span><span class="cal__day">11</span><span class="cal__day">12</span><span class="cal__day">13</span><span class="cal__day">14</span><span class="cal__day">15</span><span class="cal__day">16</span><span class="cal__day">17</span><span class="cal__day">18</span><span class="cal__day">19</span><span class="cal__day">20</span><span class="cal__day cal__day--class cal__day--gc">21</span><span class="cal__day">22</span><span class="cal__day">23</span><span class="cal__day cal__day--class cal__day--gc">24</span><span class="cal__day">25</span><span class="cal__day">26</span><span class="cal__day">27</span><span class="cal__day">28</span><span class="cal__day">29</span><span class="cal__day">30</span></div>
+          </article>
+        </div>
+      </div>
+      <p class="sched__note" data-sched-note data-i18n="dates.note.sister">Les dates de janvier à juin seront annoncées prochainement.</p>
+    </div>
+  </section>
+
   <section class="section contact" id="contact" data-od-id="contact">
     <picture>
       <source type="image/webp" srcset="medias/hero.webp 1400w">
@@ -441,6 +493,17 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
       "lieux.v2.days":"Les lundis et jeudis, deux fois par mois",
       "lieux.v2.addr":"Rue Général Leman 118, 1040 Etterbeek",
       "lieux.maps":"Ouvrir dans Google Maps",
+      "dates.title":"Dates des cours",
+      "dates.switch.gc":"GC de Maalbeek",
+      "dates.switch.sister":"The Sister Brussels Café",
+      "dates.lead.gc":"Voici toutes les dates de la saison, de septembre à juin.",
+      "dates.lead.sister":"Voici toutes les dates de la saison, de septembre à juin.",
+      "dates.note.sister":"Les dates de janvier à juin seront annoncées prochainement.",
+      "dates.cours":"Cours",
+      "dates.coursavance":"Cours avancé + pratique",
+      "dates.pratique":"Pratique",
+      "dates.debutant":"Cours débutant",
+      "dates.intermediaire":"Cours intermédiaire",
       "contact.title":"Rejoignez la communauté",
       "footer.copyright":"© 2026 Gafieira Brussels — Samba de Gafieira à Bruxelles",
       "alt.hero":"Plusieurs couples dansant la Samba de Gafieira à Bruxelles",
@@ -481,6 +544,17 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
       "lieux.v2.days":"Mondays and Thursdays, twice a month",
       "lieux.v2.addr":"Rue Général Leman 118, 1040 Etterbeek",
       "lieux.maps":"Open in Google Maps",
+      "dates.title":"Class dates",
+      "dates.switch.gc":"GC de Maalbeek",
+      "dates.switch.sister":"The Sister Brussels Café",
+      "dates.lead.gc":"Here are all the season's dates, from September to June.",
+      "dates.lead.sister":"Here are all the season's dates, from September to June.",
+      "dates.note.sister":"January to June dates will be announced soon.",
+      "dates.cours":"Class",
+      "dates.coursavance":"Advanced class + practice",
+      "dates.pratique":"Practice",
+      "dates.debutant":"Beginner class",
+      "dates.intermediaire":"Intermediate class",
       "contact.title":"Join our community",
       "footer.copyright":"© 2026 Gafieira Brussels — Samba de Gafieira in Brussels",
       "alt.hero":"Couples dancing Samba de Gafieira in Brussels",
@@ -508,6 +582,135 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
   function currentSeason(){
     if (!inSummerWindow()) return "regular";
     return store.get("gb.optout") === "1" ? "regular" : "summer";
+  }
+
+  var SCHEDULE = {
+    gc: [
+      ["2026-09-21"],["2026-09-24"],
+      ["2026-10-05"],["2026-10-08"],["2026-10-19"],["2026-10-22"],
+      ["2026-11-09"],["2026-11-12"],["2026-11-23"],["2026-11-26"],
+      ["2026-12-07"],["2026-12-10"],
+      ["2027-01-04"],["2027-01-07"],["2027-01-18"],["2027-01-21"],
+      ["2027-02-01"],["2027-02-04"],["2027-02-15"],["2027-02-18"],
+      ["2027-03-01"],["2027-03-04"],["2027-03-15"],["2027-03-18"],
+      ["2027-04-12"],["2027-04-15"],["2027-04-26"],["2027-04-29"],
+      ["2027-05-10"],["2027-05-13"],["2027-05-24"],["2027-05-27"],
+      ["2027-06-07"],["2027-06-10"],["2027-06-21"],["2027-06-24"]
+    ],
+    sister: [
+      ["2026-09-11","class"],["2026-09-18","practice"],
+      ["2026-10-02","class"],["2026-10-09","class"],["2026-10-16","practice"],["2026-10-23","class"],["2026-10-30","class"],
+      ["2026-11-06","class"],["2026-11-20","practice"],["2026-11-27","class"],
+      ["2026-12-04","class"],["2026-12-11","class"],["2026-12-18","practice"]
+    ]
+  };
+  var MONTHS = {
+    fr:["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],
+    en:["January","February","March","April","May","June","July","August","September","October","November","December"]
+  };
+  var DAYS = {
+    fr:["dim.","lun.","mar.","mer.","jeu.","ven.","sam."],
+    en:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]
+  };
+
+  function currentVenue(){ return store.get("gb.venue") === "sister" ? "sister" : "gc"; }
+
+  function classDayTitle(row, dt, venue, lang){
+    var t = I18N[lang];
+    if (venue === "sister") {
+      if (row[1] === "practice") return t["dates.pratique"] + " · 19:30–21:30";
+      return t["dates.cours"] + " 19:30–20:30 · " + t["dates.pratique"] + " 20:30–21:30";
+    }
+    var first = "19:30–20:30";
+    return t["dates.debutant"] + " " + first + " · " + t["dates.intermediaire"] + " 20:30–21:30";
+  }
+
+  function calLegendHtml(venue, lang){
+    var items = [];
+    if (venue === "sister") {
+      items = [
+        '<li><span class="cal__dot"></span><b>' + I18N[lang]["dates.coursavance"] + '</b> — 19:30–20:30 · 20:30–21:30</li>',
+        '<li><span class="cal__dot cal__dot--alt"></span><b>' + I18N[lang]["dates.pratique"] + '</b> — 19:30–21:30</li>'
+      ];
+    } else {
+      var mon = DAYS[lang][1];
+      var thu = DAYS[lang][4];
+      items = [
+        '<li><span class="cal__dot"></span><b>' + I18N[lang]["dates.debutant"] + '</b> — ' + mon + ' 19:30–20:30 · ' + thu + ' 19:30–20:30</li>',
+        '<li><span class="cal__dot cal__dot--alt"></span><b>' + I18N[lang]["dates.intermediaire"] + '</b> — ' + mon + ' 20:30–21:30 · ' + thu + ' 20:30–21:30</li>'
+      ];
+    }
+    return '<ul class="cal__legend">' + items.join("") + '</ul>';
+  }
+
+  function renderMonth(year, month, byDate, months, weekdays, venue, lang){
+    var lead = (new Date(year, month, 1).getDay() + 6) % 7;
+    var daysInMonth = new Date(year, month + 1, 0).getDate();
+    var html = '<article class="cal">';
+    html += '<h3 class="cal__name">' + months[month] + ' <span class="yr">' + year + '</span></h3>';
+    html += '<div class="cal__weekdays">';
+    for (var i = 0; i < 7; i++) html += '<span>' + weekdays[i] + '</span>';
+    html += '</div><div class="cal__grid">';
+    for (var b = 0; b < lead; b++) html += '<span class="cal__day cal__day--blank"></span>';
+    for (var d = 1; d <= daysInMonth; d++) {
+      var key = year + "-" + (month < 9 ? "0" : "") + (month + 1) + "-" + (d < 10 ? "0" : "") + d;
+      var row = byDate[key];
+      if (row) {
+        var dt = new Date(year, month, d);
+        var cls;
+        if (venue === "gc") {
+          cls = "cal__day cal__day--class cal__day--gc";
+        } else if (row[1] === "practice") {
+          cls = "cal__day cal__day--practice";
+        } else {
+          cls = "cal__day cal__day--class";
+        }
+        html += '<span class="' + cls + '" title="' + classDayTitle(row, dt, venue, lang) + '">' + d + '</span>';
+      } else {
+        html += '<span class="cal__day">' + d + '</span>';
+      }
+    }
+    html += '</div></article>';
+    return html;
+  }
+
+  function renderSchedule(){
+    var el = document.querySelector("[data-schedule]");
+    if(!el) return;
+    var lang = currentLang();
+    var venue = currentVenue();
+    var months = MONTHS[lang];
+    var weekdays = lang === "fr" ? ["lun.","mar.","mer.","jeu.","ven.","sam.","dim."] : ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+    var rows = SCHEDULE[venue] || [];
+    var byDate = {};
+    rows.forEach(function(row){ byDate[row[0]] = row; });
+    var keys = Object.keys(byDate).sort();
+    if (!keys.length) { el.innerHTML = ""; return; }
+    var p0 = keys[0].split("-");
+    var p1 = keys[keys.length - 1].split("-");
+    var y = +p0[0], m = +p0[1] - 1;
+    var endY = +p1[0], endM = +p1[1] - 1;
+    var html = calLegendHtml(venue, lang) + '<div class="cal__wrap">';
+    while (y < endY || (y === endY && m <= endM)) {
+      html += renderMonth(y, m, byDate, months, weekdays, venue, lang);
+      m++;
+      if (m > 11) { m = 0; y++; }
+    }
+    html += "</div>";
+    el.innerHTML = html;
+  }
+
+  function applyVenue(){
+    var venue = currentVenue();
+    var lang = currentLang();
+    document.querySelectorAll("[data-venue-btn]").forEach(function(b){
+      b.setAttribute("aria-pressed", b.dataset.venueBtn === venue ? "true" : "false");
+    });
+    var lead = document.querySelector("[data-sched-lead]");
+    if(lead) lead.textContent = I18N[lang]["dates.lead." + venue];
+    var note = document.querySelector("[data-sched-note]");
+    if(note) note.setAttribute("data-visible", venue === "sister" ? "true" : "false");
+    renderSchedule();
   }
 
   function applySeason(season){
@@ -545,6 +748,7 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
       b.setAttribute("aria-pressed", b.dataset.langBtn === lang ? "true" : "false");
     });
     applySeason(currentSeason());
+    applyVenue();
   }
 
   function updateHeader(){
@@ -572,6 +776,10 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
 
   document.querySelectorAll("[data-lang-btn]").forEach(function(b){
     b.addEventListener("click", function(){ store.set("gb.lang", b.dataset.langBtn); applyLang(b.dataset.langBtn); });
+  });
+
+  document.querySelectorAll("[data-venue-btn]").forEach(function(b){
+    b.addEventListener("click", function(){ store.set("gb.venue", b.dataset.venueBtn); applyVenue(); });
   });
 
   document.querySelector("[data-optout-btn]").addEventListener("click", function(){
