@@ -174,7 +174,9 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
 .cal__day--gc::before{content:"";position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--navy)}
 .cal__day--gc::after{content:"";position:absolute;right:5px;bottom:5px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
 .cal__day--practice{background:var(--accent);color:var(--navy);font-weight:600}
-.sched__switch{display:inline-flex;max-width:100%;border:1px solid var(--border);border-radius:999px;background:var(--surface);padding:4px;margin:0 0 1.4rem;gap:2px}
+.sched__toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin:0 0 1.4rem}
+.sched__switch{display:inline-flex;max-width:100%;border:1px solid var(--border);border-radius:999px;background:var(--surface);padding:4px;gap:2px}
+.sched__dl{flex:none}
 .sched__switch button{flex:1;border:0;background:transparent;color:var(--muted);font-weight:600;font-size:.92rem;line-height:1.25;padding:.55rem 1.1rem;border-radius:999px;transition:background .18s,color .18s}
 .sched__switch button:hover{color:var(--fg)}
 .sched__switch button[aria-pressed="true"]{background:var(--navy);color:var(--cream)}
@@ -408,9 +410,15 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
   <section class="section dates" id="dates" data-od-id="dates">
     <div class="container">
       <h2 class="h2" data-reveal data-i18n="dates.title" data-od-id="heading-dates">Dates des cours</h2>
-      <div class="sched__switch" data-reveal role="group" aria-label="Lieu" data-od-id="schedule-switch">
-        <button type="button" data-venue-btn="gc" aria-pressed="true" data-i18n="dates.switch.gc">GC de Maalbeek</button>
-        <button type="button" data-venue-btn="sister" aria-pressed="false" data-i18n="dates.switch.sister">The Sister Brussels Café</button>
+      <div class="sched__toolbar" data-reveal>
+        <div class="sched__switch" role="group" aria-label="Lieu" data-od-id="schedule-switch">
+          <button type="button" data-venue-btn="gc" aria-pressed="true" data-i18n="dates.switch.gc">GC de Maalbeek</button>
+          <button type="button" data-venue-btn="sister" aria-pressed="false" data-i18n="dates.switch.sister">The Sister Brussels Café</button>
+        </div>
+        <a class="btn btn--secondary sched__dl" href="https://p176-caldav.icloud.com/published/2/NDE0NTk0MjIwNDE0NTk0MhxwR8zh7IQYfWCaC7lm-qrLAkVt7isQ2kARKeQ-wNkdKG1LsmNJYloFOvEESpfiu55PWiBghRcPf5pFEezL-xI" target="_blank" rel="noopener" data-od-id="calendar-download">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 9h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg>
+          <span data-i18n="dates.download">Ajouter au calendrier</span>
+        </a>
       </div>
       <p class="lead" data-reveal data-i18n="dates.lead.gc" data-sched-lead>Voici toutes les dates de la saison, de septembre à juin.</p>
       <div data-schedule data-reveal>
@@ -494,6 +502,7 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
       "lieux.v2.addr":"Rue Général Leman 118, 1040 Etterbeek",
       "lieux.maps":"Ouvrir dans Google Maps",
       "dates.title":"Dates des cours",
+      "dates.download":"Ajouter au calendrier",
       "dates.switch.gc":"GC de Maalbeek",
       "dates.switch.sister":"The Sister Brussels Café",
       "dates.lead.gc":"Voici toutes les dates de la saison, de septembre à juin.",
@@ -545,6 +554,7 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
       "lieux.v2.addr":"Rue Général Leman 118, 1040 Etterbeek",
       "lieux.maps":"Open in Google Maps",
       "dates.title":"Class dates",
+      "dates.download":"Add to calendar",
       "dates.switch.gc":"GC de Maalbeek",
       "dates.switch.sister":"The Sister Brussels Café",
       "dates.lead.gc":"Here are all the season's dates, from September to June.",
