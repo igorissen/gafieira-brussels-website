@@ -177,6 +177,8 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
 .sched__toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin:0 0 1.4rem}
 .sched__switch{display:inline-flex;max-width:100%;border:1px solid var(--border);border-radius:999px;background:var(--surface);padding:4px;gap:2px}
 .sched__dl{flex:none}
+.sched__price{margin:0 0 1.2rem;font-size:.98rem;line-height:1.6;color:var(--muted)}
+.sched__price strong{color:var(--fg);font-weight:600}
 .sched__switch button{flex:1;border:0;background:transparent;color:var(--muted);font-weight:600;font-size:.92rem;line-height:1.25;padding:.55rem 1.1rem;border-radius:999px;transition:background .18s,color .18s}
 .sched__switch button:hover{color:var(--fg)}
 .sched__switch button[aria-pressed="true"]{background:var(--navy);color:var(--cream)}
@@ -421,6 +423,7 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
         </a>
       </div>
       <p class="lead" data-reveal data-i18n="dates.lead.gc" data-sched-lead>Voici toutes les dates de la saison, de septembre à juin.</p>
+      <p class="sched__price" data-reveal data-i18n-html="dates.price" data-od-id="dates-price">Tarif : <strong>10 €/h</strong> avec abonnement · <strong>12 €/h</strong> sans abonnement.</p>
       <div data-schedule data-reveal>
         <ul class="cal__legend">
           <li><span class="cal__dot"></span><b>Cours débutant</b> lun. 19:30–20:30 · jeu. 19:30–20:30</li>
@@ -503,6 +506,7 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
       "lieux.maps":"Ouvrir dans Google Maps",
       "dates.title":"Dates des cours",
       "dates.download":"Ajouter au calendrier",
+      "dates.price":"Tarif : <strong>10 €/h</strong> avec abonnement · <strong>12 €/h</strong> sans abonnement.",
       "dates.switch.gc":"GC de Maalbeek",
       "dates.switch.sister":"The Sister Brussels Café",
       "dates.lead.gc":"Voici toutes les dates de la saison, de septembre à juin.",
@@ -555,6 +559,7 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
       "lieux.maps":"Open in Google Maps",
       "dates.title":"Class dates",
       "dates.download":"Add to calendar",
+      "dates.price":"Price: <strong>€10/hour</strong> with a subscription · <strong>€12/hour</strong> without.",
       "dates.switch.gc":"GC de Maalbeek",
       "dates.switch.sister":"The Sister Brussels Café",
       "dates.lead.gc":"Here are all the season's dates, from September to June.",
@@ -742,6 +747,9 @@ body.menu-open .header__burger span:nth-child(3){transform:translateY(0) rotate(
     document.body.dataset.lang = lang;
     document.querySelectorAll("[data-i18n]").forEach(function(el){
       el.textContent = I18N[lang][el.dataset.i18n];
+    });
+    document.querySelectorAll("[data-i18n-html]").forEach(function(el){
+      el.innerHTML = I18N[lang][el.dataset.i18nHtml];
     });
     document.querySelectorAll("[data-i18n-alt]").forEach(function(el){
       el.alt = I18N[lang][el.dataset.i18nAlt];
