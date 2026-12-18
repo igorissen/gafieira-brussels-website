@@ -1,0 +1,60 @@
+# Render blueprint for gafieira.brussels.
+# Static export only: no server runtime, no middleware, no start command.
+# `domains:` is deliberately absent until after cutover — the old service owns
+# the hostname today, and a blueprint sync that tries to claim it can fail.
+# Add it in the tidy phase (see docs/runbooks/render-cutover.md).
+services:
+  - type: web
+    name: gafieira-brussels
+    runtime: static
+    branch: main
+    autoDeployTrigger: commit
+    buildCommand: npm ci && npm run build
+    staticPublishPath: out
+    envVars:
+      # Render also installs dependencies automatically for static sites.
+      # The build command runs `npm ci`, so skip the automatic install once.
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+    previews:
+      generation: automatic
+    headers:
+      # Specific paths first. Rendering precedence is asserted on a preview
+      # before cutover; if the catch-all wins, drop it and accept Render's
+      # default `s-maxage=300` for HTML instead of shipping duplicate headers.
+      - path: /_next/static/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /media/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=31536000
+      # No Content-Security-Policy in v1: the inline seasonal/pre-paint script
+      # forces 'unsafe-inline', so a policy would buy almost nothing until a
+      # dedicated hardening pass. Tracked as out of scope on the migration map.
+    routes:
+      # A real file/directory beats a rule, so these only fire because no
+      # resource exists at /fr or /fr/*. French is served at /.
+      - type: redirect
+        source: /fr
+        destination: /
+      - type: redirect
+        source: /fr/*
+        destination: /
